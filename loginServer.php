@@ -6,7 +6,7 @@
 
     if(isset($_POST['login']))
     {
-        $id = $_POST['id'];
+        $id = (int)($_POST['id'] ?? 0);
         $password = $_POST['password'];
         $userObj->checkUserInDB($id, $password);
     }
